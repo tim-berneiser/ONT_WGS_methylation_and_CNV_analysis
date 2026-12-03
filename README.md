@@ -4,7 +4,7 @@
 
 - Main figures [1](figures/fig_1/fig_1_plots.ipynb), [2](figures/fig_2/fig_2_plots.ipynb), [3](figures/fig_3/fig_3_plots.ipynb), [4](figures/fig_4/fig_4_plots.ipynb), [5](figures/fig_5/fig_5_plots.ipynb)
 - Supplementary figures [1](figures/supp_fig_1/supp_fig_1_plots.ipynb), [2](figures/supp_fig_2/supp_fig_2_plots.ipynb), [3](figures/supp_fig_3/supp_fig_3_plots.ipynb), [4](figures/supp_fig_4/supp_fig_4_plots.ipynb), [5](figures/supp_fig_5/supp_fig_5_plots.ipynb), [6](figures/supp_fig_6/supp_fig_6_plots.ipynb)
-- [Tables 1–5](tables/paper_tables.ipynb)
+- [Tables](tables/paper_tables.ipynb)
 
 ## Analysis files
 
